@@ -1,0 +1,99 @@
+#Saved from version 0.50.11 on 2026-11-25
+<UnitType>
+Tank
+</UnitType>
+
+<Name>
+J-27 Ordnance Transport
+</Name>
+
+<Model>
+(Fusion) NHI
+</Model>
+
+<mul id:>
+1644
+</mul id:>
+
+<year>
+3141
+</year>
+
+<originalBuildYear>
+3141
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<role>
+None
+</role>
+
+<motion_type>
+Tracked
+</motion_type>
+
+<transporters>
+cargobay:1.0:0:1::-1:0
+troopspace:4.0
+</transporters>
+
+<cruiseMP>
+5
+</cruiseMP>
+
+<engine_type>
+0
+</engine_type>
+
+<armor_type>
+0
+</armor_type>
+
+<armor_tech_rating>
+0
+</armor_tech_rating>
+
+<armor_tech_level>
+0
+</armor_tech_level>
+
+<armor>
+2
+1
+1
+2
+2
+</armor>
+
+<Body Equipment>
+</Body Equipment>
+
+<Front Equipment>
+</Front Equipment>
+
+<Right Equipment>
+RemoteSensorDispenser
+</Right Equipment>
+
+<Left Equipment>
+</Left Equipment>
+
+<Rear Equipment>
+Hitch
+</Rear Equipment>
+
+<Turret Equipment>
+</Turret Equipment>
+
+<source>
+TR:3039
+</source>
+
+<tonnage>
+10.0
+</tonnage>
+
+
